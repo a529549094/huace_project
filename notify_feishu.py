@@ -12,6 +12,7 @@ import urllib.request
 
 STATUS_KEYS = ("passed", "failed", "broken", "skipped")
 WEBHOOK_FILE = "/Users/a/.jenkins/feishu_webhook"
+DEFAULT_JENKINS_URL = "http://127.0.0.1:8080"
 
 
 def resolve_webhook():
@@ -43,7 +44,11 @@ def resolve_build_url():
     build_url = os.getenv("BUILD_URL", "").strip()
     if build_url:
         return build_url
-    jenkins_url = os.getenv("JENKINS_URL", "").rstrip("/")
+    jenkins_url = (
+        os.getenv("JENKINS_URL", "").strip()
+        or os.getenv("JENKINS_BASE_URL", "").strip()
+        or DEFAULT_JENKINS_URL
+    ).rstrip("/")
     job_name = os.getenv("JOB_NAME", "").strip()
     build_number = os.getenv("BUILD_NUMBER", "").strip()
     if jenkins_url and job_name and build_number:
