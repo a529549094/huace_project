@@ -1,5 +1,0 @@
-[32m14:45:46[0m | [1mINFO    [0m | [36m[全局HTTP客户端] 初始化[0m
-[32m14:45:46[0m | [1mINFO    [0m | [36m请求 GET, http://novel.hctestedu.com/book/listBookCategory[0m
-[32m14:45:46[0m | [1mINFO    [0m | [36m响应状态码: 200[0m
-[32m14:45:46[0m | [1mINFO    [0m | [36m响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"1","workDirection":"1","name":"其他类型","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"2","workDirection":"0","name":"历史军事","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"3","workDirection":"0","name":"武侠修真","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"4","workDirection":"0","name":"玄幻魔法","sort":null,"create[0m
-[32m14:45:46[0m | [1mINFO    [0m | [36m[作品分类] 共 7 个分类[0m

@@ -1,3 +1,0 @@
-[32m14:45:47[0m | [1mINFO    [0m | [36m请求 POST, http://novel.hctestedu.com/user/login[0m
-[32m14:45:47[0m | [1mINFO    [0m | [36m响应状态码: 200[0m
-[32m14:45:47[0m | [1mINFO    [0m | [36m响应结果: {"code":"1004","msg":"手机号或密码错误！","data":null}[0m

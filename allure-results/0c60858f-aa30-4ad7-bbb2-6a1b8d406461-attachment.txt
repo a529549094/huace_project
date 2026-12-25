@@ -1,5 +1,0 @@
-[32m14:45:46[0m | [1mINFO    [0m | [36m[登录] 请求参数: {'username': '15574113906', 'password': '123456'}[0m
-[32m14:45:46[0m | [1mINFO    [0m | [36m请求 POST, http://novel.hctestedu.com/user/login[0m
-[32m14:45:46[0m | [1mINFO    [0m | [36m响应状态码: 200[0m
-[32m14:45:46[0m | [1mINFO    [0m | [36m响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU4MjU5NDgsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTIyMTE0ODUwNH0.8-d04_b2MWvwAnoQn7Kh8QW1uJXddHqxgbjS5IGwbpiZnfvZ1dGhGShTB-__iBqqdyGZbTCUY72jMGo4X3I-tg"}}[0m
-[32m14:45:46[0m | [1mINFO    [0m | [36m[登录成功] token: eyJhbGciOiJIUzUxMiJ9...[0m
