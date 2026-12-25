@@ -38,6 +38,19 @@ def collect(result_dir="allure-results"):
     return stats
 
 
+def resolve_build_url():
+    """优先用 BUILD_URL，缺失时用 JENKINS_URL 拼出构建页地址"""
+    build_url = os.getenv("BUILD_URL", "").strip()
+    if build_url:
+        return build_url
+    jenkins_url = os.getenv("JENKINS_URL", "").rstrip("/")
+    job_name = os.getenv("JOB_NAME", "").strip()
+    build_number = os.getenv("BUILD_NUMBER", "").strip()
+    if jenkins_url and job_name and build_number:
+        return f"{jenkins_url}/job/{job_name}/{build_number}/"
+    return ""
+
+
 def build_text(stats, build_url, job_name, build_number, exit_code):
     total = sum(stats.values())
     rate = stats["passed"] / total * 100 if total else 0.0
@@ -69,7 +82,7 @@ def notify(exit_code=0, result_dir="allure-results"):
 
     text = build_text(
         collect(result_dir),
-        os.getenv("BUILD_URL", ""),
+        resolve_build_url(),
         os.getenv("JOB_NAME", "api_test"),
         os.getenv("BUILD_NUMBER", ""),
         exit_code,
