@@ -61,7 +61,7 @@ def build_text(stats, build_url, job_name, build_number, exit_code):
     rate = stats["passed"] / total * 100 if total else 0.0
     verdict = "成功" if exit_code == 0 else "失败"
     return (
-        f"【{job_name} #{build_number}】构建{verdict}\n"
+        f"【{job_name}】构建{verdict}\n"
         f"通过率：{rate:.1f}%（{stats['passed']}/{total}）\n"
         f"失败：{stats['failed']}　异常：{stats['broken']}　跳过：{stats['skipped']}\n"
         f"构建页：{build_url}\n"
