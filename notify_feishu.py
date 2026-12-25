@@ -56,23 +56,36 @@ def resolve_build_url():
     return ""
 
 
-def build_text(stats, build_url, job_name, build_number, exit_code):
+def build_payload(stats, build_url, job_name, build_number, exit_code):
+    """构造富文本消息，让「Allure 报告」以可点击文字展示而非裸露链接"""
     total = sum(stats.values())
     rate = stats["passed"] / total * 100 if total else 0.0
     verdict = "成功" if exit_code == 0 else "失败"
-    return (
-        f"【{job_name} #{build_number}】构建{verdict}\n"
-        f"通过率：{rate:.1f}%（{stats['passed']}/{total}）\n"
-        f"失败：{stats['failed']}　异常：{stats['broken']}　跳过：{stats['skipped']}\n"
-        f"构建页：{build_url}\n"
-        f"Allure 报告：{build_url}allure"
+    title = f"【{job_name} #{build_number}】构建{verdict}"
+    lines = [
+        [{"tag": "text", "text": f"通过率：{rate:.1f}%（{stats['passed']}/{total}）"}],
+        [{"tag": "text",
+          "text": f"失败：{stats['failed']}　异常：{stats['broken']}　跳过：{stats['skipped']}"}],
+        [
+            {"tag": "a", "text": "构建页", "href": build_url},
+            {"tag": "text", "text": "　"},
+            {"tag": "a", "text": "Allure 报告", "href": build_url + "allure"},
+        ],
+    ]
+    payload = {
+        "msg_type": "post",
+        "content": {"post": {"zh_cn": {"title": title, "content": lines}}},
+    }
+    log_text = "\n".join(
+        [title] + [line[0]["text"] for line in lines[:2]] + ["构建页 / Allure 报告：可点击链接"]
     )
+    return payload, log_text
 
 
-def send(webhook, text):
-    payload = json.dumps({"msg_type": "text", "content": {"text": text}}).encode()
+def send(webhook, payload):
+    body = json.dumps(payload).encode()
     request = urllib.request.Request(
-        webhook, data=payload, headers={"Content-Type": "application/json"}
+        webhook, data=body, headers={"Content-Type": "application/json"}
     )
     with urllib.request.urlopen(request, timeout=15) as response:
         return response.read().decode()
@@ -85,15 +98,15 @@ def notify(exit_code=0, result_dir="allure-results"):
         print("[Lark] 未找到 webhook，跳过推送")
         return False
 
-    text = build_text(
+    payload, log_text = build_payload(
         collect(result_dir),
         resolve_build_url(),
         os.getenv("JOB_NAME", "api_test"),
         os.getenv("BUILD_NUMBER", ""),
         exit_code,
     )
-    print("[Lark] 推送内容:\n" + text)
-    print("[Lark] 响应:", send(webhook, text))
+    print("[Lark] 推送内容:\n" + log_text)
+    print("[Lark] 响应:", send(webhook, payload))
     return True
 
 
