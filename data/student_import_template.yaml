@@ -1,0 +1,50 @@
+# 下载学生导入模板接口测试数据：GET /api/students/import/template
+# 一行 = 一组入参（仅鉴权控制）+ 期望结果
+interface:
+  key: downloadStudentImportTemplate
+  name: 下载学生导入模板接口
+  method: GET
+  path: /api/students/import/template
+  doc: 02-测试/接口测试用例/学生成绩管理系统_接口测试用例.md
+  sheet_name: 导入数据
+  sheet_headers: [学号, 姓名, 数学, 英语, 语文]
+
+cases:
+  - case_id: f46dbc04a5194edf8a6f76eb2620b546
+    title: 正常下载模板
+    priority: P0
+    status: 200
+    expect_content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    expect_disposition: .xlsx
+    expect_sheet_headers: true
+
+  - case_id: fb6d0b9bebb8467494f4bd6679de213f
+    title: 未携带 Token
+    priority: P1
+    token: none
+    status: 401
+    code: 401
+    msg: 未登录
+    data_empty: true
+
+  - case_id: 1db39c282bc3420eaf7f0c8b132a0ee1
+    title: 无效 Token
+    priority: P1
+    token: invalid
+    status: 401
+    code: 401
+    msg: 未登录
+
+  - case_id: ae011c948bdb417ab61cf023c63be28d
+    title: 重复下载内容一致
+    priority: P2
+    repeat: 2
+    status: 200
+    expect_content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    expect_sheet_headers: true
+
+  - case_id: bf55fa6113ae4f70b986c111d0026278
+    title: 响应体为二进制流而非 JSON
+    priority: P3
+    status: 200
+    expect_magic: PK

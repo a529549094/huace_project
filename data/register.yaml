@@ -1,0 +1,90 @@
+# 注册接口测试数据：POST /api/auth/register
+# 一行 = 一组入参 + 期望结果；入参列之外的 status/code/msg/field/type/expect_* 均为期望结果
+interface:
+  key: register
+  name: 注册接口
+  method: POST
+  path: /api/auth/register
+  doc: 02-测试/接口测试用例/学生成绩管理系统_接口测试用例.md
+
+# 占位符：{{ 唯一用户名 }} 每次运行生成并清理；{{ 正确密码 }}/{{ 测试账号 }}/{{ 测试密码 }} 取自 config.settings
+cases:
+  - case_id: 4853002e878b4e638fd17251b6471e38
+    title: 正常注册新账号
+    priority: P0
+    username: "{{ 唯一用户名 }}"
+    password: "{{ 正确密码 }}"
+    status: 200
+    code: 200
+    msg: success
+    expect_data_fields: [id, username, created_at]
+    post: db_user
+
+  - case_id: 0c2ae334af404e68b294f66ac8f0c1c9
+    title: 用户名已存在
+    priority: P1
+    username: "{{ 测试账号 }}"
+    password: "{{ 测试密码 }}"
+    status: 409
+    code: 409
+    msg: 已存在
+    data_empty: true
+
+  - case_id: 62ec09b4ed4b4c98b2e1c71ad1b0a5aa
+    title: 用户名为空字符串
+    priority: P1
+    username: ""
+    password: "{{ 正确密码 }}"
+    status: 422
+    field: username
+    msg: at least 1 character
+
+  - case_id: b9821b06e9b44e90bc0d0f5a0bd7c0d9
+    title: 缺少必填字段 password
+    priority: P1
+    username: "{{ 唯一用户名 }}"
+    status: 422
+    field: password
+    type: missing
+
+  - case_id: bd9e566369434240a7e4007c6ddbd68e
+    title: 用户名长度超限（51 字符）
+    priority: P2
+    username: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    password: "{{ 正确密码 }}"
+    status: 422
+    field: username
+    msg: at most 50
+
+  - case_id: bcf00566649442eab245e4be38c3f8d0
+    title: 密码长度超限（73 字符）
+    priority: P2
+    username: "{{ 唯一用户名 }}"
+    password: "ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp"
+    status: 422
+    field: password
+    msg: at most 72
+
+  - case_id: 1a63801578b74804b97e31f10aea1e78
+    title: 密码为最小长度边界（1 位）
+    priority: P2
+    username: "{{ 唯一用户名 }}"
+    password: a
+    status: 200
+    code: 200
+    msg: success
+
+  - case_id: c28d3105731d436a911b1f04aea85d52
+    title: 请求体为空对象
+    priority: P2
+    status: 422
+    field: username
+    type: missing
+
+  - case_id: ce04ad4e38594e259abbae009cb1c4f9
+    title: 用户名为 null
+    priority: P3
+    username: null
+    password: "{{ 正确密码 }}"
+    status: 422
+    field: username

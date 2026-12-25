@@ -1,14 +1,16 @@
 # -*- coding: utf-8 -*-
-import allure
 import requests
+
 from utils.logger import logger
 
+
 class HttpClient:
+    """统一请求入口：日志记录 + 异常分类"""
+
     def __init__(self, base_url):
         self.base_url = base_url
         self.session = requests.session()
 
-    @allure.step("发送请求")
     def send(self, method, path, **kwargs):
         url = self.base_url + path
         logger.info(f"请求 {method}, {url}")

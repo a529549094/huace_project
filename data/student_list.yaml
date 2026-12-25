@@ -1,0 +1,126 @@
+# 学生列表接口测试数据：GET /api/students
+# 一行 = 一组 URL 参数 + 期望结果；token 列控制鉴权（none/invalid/expired，缺省用有效 Token）
+interface:
+  key: listStudents
+  name: 学生列表接口
+  method: GET
+  path: /api/students
+  doc: 02-测试/接口测试用例/学生成绩管理系统_接口测试用例.md
+
+# 占位符：{{ 关键字 }} 由 pre=关键字学生 创建的学生学号替换
+cases:
+  - case_id: 7f815640ae554f4486c4a9eff0981111
+    title: 默认分页查询
+    priority: P0
+    status: 200
+    code: 200
+    msg: success
+    expect_page: 1
+    expect_page_size: 10
+
+  - case_id: 5c39161ebe0644b49e3e231e99b2fb0e
+    title: 指定分页查询
+    priority: P1
+    page: 2
+    page_size: 5
+    pre: 分页数据
+    status: 200
+    code: 200
+    expect_page: 2
+    expect_page_size: 5
+
+  - case_id: b465d2da390544a48aba7e4b77e2f660
+    title: 关键字模糊查询
+    priority: P1
+    keyword: "{{ 关键字 }}"
+    pre: 关键字学生
+    status: 200
+    code: 200
+    expect_total_ge: 1
+
+  - case_id: 17770e7504f442d0b54b1853b6eeac3a
+    title: 按总分升序排序
+    priority: P2
+    sort_field: total_score
+    order: asc
+    pre: 排序数据
+    status: 200
+    code: 200
+    expect_sorted_asc: total_score
+
+  - case_id: c36c92f6ee4049f68a51c9a911895855
+    title: 未携带 Token
+    priority: P1
+    token: none
+    status: 401
+    code: 401
+    msg: 未登录
+    data_empty: true
+
+  - case_id: c58c4960084a4d2087c31903d4d54f05
+    title: 无效 Token
+    priority: P1
+    token: invalid
+    status: 401
+    code: 401
+    msg: 未登录
+
+  - case_id: fe47bb55501e475888b91a6c199d67b8
+    title: 过期 Token
+    priority: P2
+    token: expired
+    status: 401
+    code: 401
+    msg: 未登录
+
+  - case_id: ba3e8a4103a44f02a970a949242f59a4
+    title: 页码为 0（下边界）
+    priority: P2
+    page: 0
+    status: 422
+    field: page
+    msg: greater than or equal to 1
+
+  - case_id: 9607c8ec311742aaafd16d34b61a0b79
+    title: 分页大小为 101（上边界）
+    priority: P2
+    page_size: 101
+    status: 422
+    field: page_size
+    msg: less than or equal to 100
+
+  - case_id: 43fd8a4bd90240ea8a89869bba52361a
+    title: 分页大小为 100（合法上边界）
+    priority: P3
+    page_size: 100
+    status: 200
+    code: 200
+    expect_page_size: 100
+
+  - case_id: 4a09fbfafb184114ac1e995b0075c623
+    title: 非法排序字段
+    priority: P2
+    sort_field: hack
+    order: asc
+    status: 400
+    code: 400
+    msg: 排序字段
+
+  - case_id: aedb004f1a494d5eb4217849d6fb8b29
+    title: 非法排序方向
+    priority: P2
+    sort_field: id
+    order: random
+    status: 400
+    code: 400
+    msg: asc 或 desc
+
+  - case_id: 7d1b968bd1d743e887ca021e6311701c
+    title: 超大页码
+    priority: P3
+    page: 9999
+    page_size: 10
+    status: 200
+    code: 200
+    expect_items_empty: true
+    expect_total_unchanged: true

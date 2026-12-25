@@ -1,0 +1,6 @@
+# 数据驱动示例，落地业务时替换为真实接口参数
+example:
+  - desc: "正常场景"
+    expected_code: "200"
+  - desc: "异常场景"
+    expected_code: "1004"

@@ -1,0 +1,83 @@
+# 登录接口测试数据：POST /api/auth/login
+# 一行 = 一组入参 + 期望结果；入参列之外的 status/code/msg/field/type/expect_* 均为期望结果
+interface:
+  key: login
+  name: 登录接口
+  method: POST
+  path: /api/auth/login
+  doc: 02-测试/接口测试用例/学生成绩管理系统_接口测试用例.md
+
+# 占位符：{{ 测试账号 }}/{{ 测试密码 }} 取自 config.settings；{{ 不存在账号 }} 为固定无效账号
+cases:
+  - case_id: 1579525ec07246a7a4adcd885bfbe3a0
+    title: 正确账号密码登录
+    priority: P0
+    username: "{{ 测试账号 }}"
+    password: "{{ 测试密码 }}"
+    status: 200
+    code: 200
+    msg: success
+    token_type: bearer
+    expect_data_fields: [access_token, user.id, user.username]
+
+  - case_id: b37cb376ddb64e46b070add2726536b7
+    title: 密码错误
+    priority: P1
+    username: "{{ 测试账号 }}"
+    password: WrongPass999
+    status: 401
+    code: 401
+    msg: 用户名或密码错误
+    data_empty: true
+
+  - case_id: b2c58395044a457cab49fa12e3083323
+    title: 账号不存在
+    priority: P1
+    username: "{{ 不存在账号 }}"
+    password: "{{ 正确密码 }}"
+    status: 401
+    code: 401
+    msg: 用户名或密码错误
+    data_empty: true
+
+  - case_id: b8c3d87045f14cf0866d07c9f337e918
+    title: 缺少必填字段 password
+    priority: P1
+    username: "{{ 测试账号 }}"
+    status: 422
+    field: password
+    type: missing
+
+  - case_id: 105b9f5bc2c84db2a329a32a09c5e15e
+    title: 用户名为空字符串
+    priority: P2
+    username: ""
+    password: "{{ 正确密码 }}"
+    status: 422
+    field: username
+
+  - case_id: 83310326cc4b4ae5803bdfae32692b13
+    title: 用户名长度超限（51 字符）
+    priority: P2
+    username: "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    password: "{{ 正确密码 }}"
+    status: 422
+    field: username
+    msg: at most 50
+
+  - case_id: 0c00f7f7d5ca41b69036ef7bf7ec7e3f
+    title: 密码为最小长度边界（1 位）
+    priority: P3
+    username: "{{ 测试账号 }}"
+    password: a
+    status: 401
+    code: 401
+    msg: 用户名或密码错误
+    data_empty: true
+
+  - case_id: 938d7d82e17f45ee99cd51379b574f2e
+    title: 请求体为空
+    priority: P2
+    status: 422
+    field: body
+    type: missing

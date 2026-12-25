@@ -22,3 +22,6 @@ config/local*.py
 .idea/
 .vscode/
 .DS_Store
+.trae/
+.trae-html-share-packages/
+.screenshots/

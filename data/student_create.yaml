@@ -1,0 +1,136 @@
+# 新增学生接口测试数据：POST /api/students
+# 一行 = 一组请求体参数 + 期望结果
+interface:
+  key: createStudent
+  name: 新增学生接口
+  method: POST
+  path: /api/students
+  doc: 02-测试/接口测试用例/学生成绩管理系统_接口测试用例.md
+
+# 占位符：{{ 唯一学号 }} 每次运行生成并清理；{{ 已存在学号 }} 由 pre=已存在学生 造数提供
+cases:
+  - case_id: 134410ca5a95408ebd9f7b9eb9d01750
+    title: 正常创建学生
+    priority: P0
+    student_no: "{{ 唯一学号 }}"
+    name: 自动化学生
+    math: 90
+    english: 80
+    chinese: 70
+    status: 200
+    code: 200
+    msg: success
+    expect_data_fields: [id, student_no, name, created_at]
+    expect_total_score: 240
+    post: db_student
+
+  - case_id: 9409069324e14576926f06eb111e280d
+    title: 学号重复
+    priority: P1
+    student_no: "{{ 已存在学号 }}"
+    name: 重复学号学生
+    math: 90
+    english: 80
+    chinese: 70
+    pre: 已存在学生
+    status: 409
+    code: 409
+    msg: 学号已存在
+    data_empty: true
+
+  - case_id: 9c90836d9f7f410cb22461b19ff67330
+    title: 缺少必填字段 name
+    priority: P1
+    student_no: "{{ 唯一学号 }}"
+    math: 90
+    english: 80
+    chinese: 70
+    status: 422
+    field: name
+    type: missing
+
+  - case_id: ac772fcac75645e59a5c0f6955e4950c
+    title: 数学成绩超出上限（101）
+    priority: P1
+    student_no: "{{ 唯一学号 }}"
+    name: 越界分数学生
+    math: 101
+    english: 80
+    chinese: 70
+    status: 422
+    field: math
+    msg: less than or equal to 100
+
+  - case_id: 1156766c8b2342d59720cd7b6e7e797e
+    title: 英语成绩为负数（-1）
+    priority: P2
+    student_no: "{{ 唯一学号 }}"
+    name: 负分学生
+    math: 90
+    english: -1
+    chinese: 70
+    status: 422
+    field: english
+    msg: greater than or equal to 0
+
+  - case_id: a306529f9a604d1d955db0c165c2b616
+    title: 学号长度超限（21 字符）
+    priority: P2
+    student_no: "999999999999999999999"
+    name: 超长学号学生
+    math: 90
+    english: 80
+    chinese: 70
+    status: 422
+    field: student_no
+    msg: at most 20
+
+  - case_id: 44770f78668f4c809b5fa1c9d0abfb74
+    title: 未携带 Token
+    priority: P1
+    student_no: "{{ 唯一学号 }}"
+    name: 无Token学生
+    math: 90
+    english: 80
+    chinese: 70
+    token: none
+    status: 401
+    code: 401
+    msg: 未登录
+    data_empty: true
+
+  - case_id: 063edbaae128444ba75f9a1327dc030d
+    title: 成绩为 0 与 100 边界值
+    priority: P2
+    student_no: "{{ 唯一学号 }}"
+    name: 边界分数学生
+    math: 0
+    english: 100
+    chinese: 0
+    status: 200
+    code: 200
+    expect_total_score: 100
+
+  - case_id: 3515cf77f46a4107b8b141f341ba5715
+    title: 成绩以字符串形式传入
+    priority: P3
+    student_no: "{{ 唯一学号 }}"
+    name: 字符串成绩学生
+    math: "90"
+    english: "80"
+    chinese: "70"
+    status: 200
+    code: 200
+    expect_total_score: 240
+
+  - case_id: 10a6a85bb8b44266a8f8880bb3ec3e50
+    title: 姓名为空白字符
+    priority: P3
+    xfail: 已知缺陷：姓名纯空格未被校验，接口返回 200 且落库成功
+    student_no: "{{ 唯一学号 }}"
+    name: "  "
+    math: 90
+    english: 80
+    chinese: 70
+    status: 400
+    msg: 姓名
