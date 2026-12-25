@@ -1,0 +1,4 @@
+[32m14:45:46[0m | [1mINFO    [0m | [36m请求 GET, http://novel.hctestedu.com/book/queryBookDetail/1085[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m响应状态码: 200[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m响应结果: {"code":"200","msg":"SUCCESS","data":{"id":"1085","workDirection":"0","catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":"1088","wordCount":"2509","commentCount":"4","yesterdayBuy":"0","lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"2023-04-05T06:04:51.000+0000","isVip":"0","status":"0","updateTime"[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m[查看详情成功] 书名: 斗破苍穹番外[0m

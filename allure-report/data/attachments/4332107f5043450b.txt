@@ -1,0 +1,4 @@
+[32m14:45:47[0m | [1mINFO    [0m | [36m请求 GET, http://novel.hctestedu.com/book/searchByPage[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m响应状态码: 200[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"1128","list":[{"id":"118","workDirection":null,"catId":"5","catName":"科幻灵异","picUrl":"/localPic/2021/08/08/2d7c0038fa6443988799295d35ab5b24.jpg","bookName":"我的123反派生涯","authorId":"1","authorName":"作者：桃符","bookDesc":"高考前夕，班里的吊车尾张浩宇突然被神奇的反派系统附体，至此他逆天改命，开启他传奇的反派生涯。 鹿鼎记的世界，我是郑克爽，笑傲江湖的世界，我是田伯光。射雕英雄传的世界，我是欧阳克，神雕侠侣的世界我是尹志平。 无数的世界我都充当着反派的角色，我的口号是：欺负主角是我的义务，调戏女主是我的责任！ 最新章节推荐地址：https://m.shuquge.com/s/144685.html","score":"4.9","[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m测试会话结束[0m

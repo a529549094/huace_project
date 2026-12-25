@@ -1,0 +1,5 @@
+[32m14:45:47[0m | [1mINFO    [0m | [36m[评论书籍] 请求参数: {'bookId': '1085', 'commentContent': '这本书非常好看，强烈推荐！'}[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m请求 POST, http://novel.hctestedu.com/book/addBookComment[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m响应状态码: 200[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m响应结果: {"code":"200","msg":"SUCCESS","data":null}[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m[评论成功] 书籍ID: 1085[0m

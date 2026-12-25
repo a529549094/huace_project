@@ -1,0 +1,3 @@
+[32m14:45:47[0m | [1mINFO    [0m | [36m请求 POST, http://novel.hctestedu.com/user/login[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m响应状态码: 200[0m
+[32m14:45:47[0m | [1mINFO    [0m | [36m响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU4MjU5NDksInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTIyMTE0OTM3MX0.9p6bmgzm-7eM74r2zPAiX25VwhxsUrot_R063B6m_JhdGaUh8ZAsPRP8QKa_caWt9ECWmFhhfrBXJaRT7bGrEg"}}[0m

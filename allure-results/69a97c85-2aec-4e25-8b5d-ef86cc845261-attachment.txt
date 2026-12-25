@@ -1,0 +1,4 @@
+[32m14:45:46[0m | [1mINFO    [0m | [36m请求 GET, http://novel.hctestedu.com/book/listClickRank[0m
+[32m14:45:46[0m | [1mINFO    [0m | [36m响应状态码: 200[0m
+[32m14:45:46[0m | [1mINFO    [0m | [36m响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu[0m
+[32m14:45:46[0m | [1mINFO    [0m | [36m[点击榜单] 共 10 本书[0m

@@ -1,0 +1,326 @@
+2026-07-28 00:08:26 | INFO     | [全局HTTP客户端] 初始化
+2026-07-28 00:08:27 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:08:27 | INFO     | 响应状态码: 200
+2026-07-28 00:08:27 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzMzMDksInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE2ODUwOTA5NX0.iUQqcWxdnC9W-M0evde7LncLp7H1rBJMbo5M3uD1JSqZtn9MFSw5oI-TUTrvXDzO8Otld6lz2bG-5WBEw7A3Kw"}}
+2026-07-28 00:08:27 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:08:28 | INFO     | 响应状态码: 200
+2026-07-28 00:08:28 | INFO     | 响应结果: {"code":"1004","msg":"手机号或密码错误！","data":null}
+2026-07-28 00:08:28 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:08:28 | INFO     | 响应状态码: 200
+2026-07-28 00:08:28 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 00:08:28 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:08:28 | INFO     | 响应状态码: 200
+2026-07-28 00:08:28 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"1128","list":[{"id":"118","workDirection":null,"catId":"5","catName":"科幻灵异","picUrl":"/localPic/2021/08/08/2d7c0038fa6443988799295d35ab5b24.jpg","bookName":"我的123反派生涯","authorId":"1","authorName":"作者：桃符","bookDesc":"高考前夕，班里的吊车尾张浩宇突然被神奇的反派系统附体，至此他逆天改命，开启他传奇的反派生涯。 鹿鼎记的世界，我是郑克爽，笑傲江湖的世界，我是田伯光。射雕英雄传的世界，我是欧阳克，神雕侠侣的世界我是尹志平。 无数的世界我都充当着反派的角色，我的口号是：欺负主角是我的义务，调戏女主是我的责任！ 最新章节推荐地址：https://m.shuquge.com/s/144685.html","score":"4.9","
+2026-07-28 00:08:28 | INFO     | 测试会话结束
+2026-07-28 00:09:25 | INFO     | [全局HTTP客户端] 初始化
+2026-07-28 00:09:25 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:09:26 | INFO     | 响应状态码: 200
+2026-07-28 00:09:26 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzMzNjcsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE2ODU2NzE5M30.YsX7i3Tz96GunfD9RU1HXVoaWB-Qae4neEPIMCFJwuYqzh8laGewXAA13RimskbywRKJW-h9kHuVBRxNrPQ0pQ"}}
+2026-07-28 00:09:26 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:09:26 | INFO     | 响应状态码: 200
+2026-07-28 00:09:26 | INFO     | 响应结果: {"code":"1004","msg":"手机号或密码错误！","data":null}
+2026-07-28 00:09:26 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:09:26 | INFO     | 响应状态码: 200
+2026-07-28 00:09:26 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 00:09:26 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:09:26 | INFO     | 响应状态码: 200
+2026-07-28 00:09:26 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"1128","list":[{"id":"118","workDirection":null,"catId":"5","catName":"科幻灵异","picUrl":"/localPic/2021/08/08/2d7c0038fa6443988799295d35ab5b24.jpg","bookName":"我的123反派生涯","authorId":"1","authorName":"作者：桃符","bookDesc":"高考前夕，班里的吊车尾张浩宇突然被神奇的反派系统附体，至此他逆天改命，开启他传奇的反派生涯。 鹿鼎记的世界，我是郑克爽，笑傲江湖的世界，我是田伯光。射雕英雄传的世界，我是欧阳克，神雕侠侣的世界我是尹志平。 无数的世界我都充当着反派的角色，我的口号是：欺负主角是我的义务，调戏女主是我的责任！ 最新章节推荐地址：https://m.shuquge.com/s/144685.html","score":"4.9","
+2026-07-28 00:09:26 | INFO     | 测试会话结束
+2026-07-28 00:32:38 | INFO     | [全局HTTP客户端] 初始化
+2026-07-28 00:32:38 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:32:39 | INFO     | 响应状态码: 200
+2026-07-28 00:32:39 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"10","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 00:32:39 | INFO     | [搜索书籍成功] 找到 3 本书, 第一个书籍ID: 1085
+2026-07-28 00:32:39 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:32:39 | INFO     | 响应状态码: 200
+2026-07-28 00:32:39 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzQ3NjAsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE2OTk2MDQwMn0.Wp6Qd5o3jN7dHSLJo5mT52Imn1C-kpbnc8nIsrNd6QTlvY0RxXH8ednHT38nyPqxHXMhoAYtiSk0xOzkxnpp8w"}}
+2026-07-28 00:32:39 | INFO     | [全局登录成功] token: eyJhbGciOiJIUzUxMiJ9...
+2026-07-28 00:32:39 | INFO     | 请求 GET, http://novel.hctestedu.com/user/listBookShelfByPage
+2026-07-28 00:32:39 | INFO     | 响应状态码: 200
+2026-07-28 00:32:39 | INFO     | 响应结果: {"code":"1001","msg":"未登录或登陆失效！","data":null}
+2026-07-28 00:32:44 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:32:44 | INFO     | 响应状态码: 200
+2026-07-28 00:32:44 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzQ3NjUsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE2OTk2NTYzM30.o_g2FiieLCxgTFWNkg4wuTBaFVNdAURVZQ_s-2xEdDb86Uz0PmB_oP3HzbLJ2XGdoD0nb5xa6aZwU1gi0tAJnA"}}
+2026-07-28 00:32:44 | INFO     | [登录成功] token: eyJhbGciOiJIUzUxMiJ9...
+2026-07-28 00:32:44 | INFO     | 请求 GET, http://novel.hctestedu.com/book/queryBookDetail/1085
+2026-07-28 00:32:44 | INFO     | 响应状态码: 200
+2026-07-28 00:32:44 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"id":"1085","workDirection":"0","catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":"1087","wordCount":"2509","commentCount":"4","yesterdayBuy":"0","lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"2023-04-05T06:04:51.000+0000","isVip":"0","status":"0","updateTime"
+2026-07-28 00:32:44 | INFO     | [查看书籍详情成功] 书名: 斗破苍穹番外
+2026-07-28 00:32:44 | INFO     | 请求 GET, http://novel.hctestedu.com/user/listReadHistoryByPage
+2026-07-28 00:32:44 | INFO     | 响应状态码: 200
+2026-07-28 00:32:44 | INFO     | 响应结果: {"code":"1001","msg":"未登录或登陆失效！","data":null}
+2026-07-28 00:32:44 | INFO     | 请求 GET, http://novel.hctestedu.com/user/userInfo
+2026-07-28 00:32:45 | INFO     | 响应状态码: 200
+2026-07-28 00:32:45 | INFO     | 响应结果: {"code":"1001","msg":"未登录或登陆失效！","data":null}
+2026-07-28 00:32:45 | INFO     | 测试会话结束
+2026-07-28 00:33:09 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:33:09 | INFO     | 响应状态码: 200
+2026-07-28 00:33:09 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzQ3OTEsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE2OTk5MTA0M30.kfyqvSv1P_BlntprucZE059Dgs5EEz6cqjP7Mn-nGMIgh6IWUEcwCm4_-KMUFiLir6JqzFrQG3giS4WmQLTwoA"}}
+2026-07-28 00:33:28 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:33:29 | INFO     | 响应状态码: 200
+2026-07-28 00:33:29 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzQ4MTAsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE3MDAxMDI0NH0.VcHUfgqhg-1QCWbF449O3ayRkSkmxI9D6Dz-f8AOVt30Kl1KeKZM6IF5lvLGpSKZXlvPuXeSR7wJJAKAKE_0LA"}}
+2026-07-28 00:33:29 | INFO     | 请求 GET, http://novel.hctestedu.com/user/userInfo
+2026-07-28 00:33:29 | INFO     | 响应状态码: 200
+2026-07-28 00:33:29 | INFO     | 响应结果: {"code":"1001","msg":"未登录或登陆失效！","data":null}
+2026-07-28 00:33:47 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:33:47 | INFO     | 响应状态码: 200
+2026-07-28 00:33:47 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzQ4MjksInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE3MDAyOTA4MH0.avzZhFd5x1WSFdTBhFtk6K_TXcisj5VWN___WTNoLRqIJ3CHmOfnw5_OykJTZp1JwWOGkELMqMdKwpS4T3aQvw"}}
+2026-07-28 00:33:47 | INFO     | 请求 GET, http://novel.hctestedu.com/user/userInfo
+2026-07-28 00:33:48 | INFO     | 响应状态码: 200
+2026-07-28 00:33:48 | INFO     | 响应结果: {"code":"1001","msg":"未登录或登陆失效！","data":null}
+2026-07-28 00:34:57 | INFO     | [全局HTTP客户端] 初始化
+2026-07-28 00:34:57 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listBookCategory
+2026-07-28 00:34:57 | INFO     | 响应状态码: 200
+2026-07-28 00:34:57 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"1","workDirection":"1","name":"其他类型","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"2","workDirection":"0","name":"历史军事","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"3","workDirection":"0","name":"武侠修真","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"4","workDirection":"0","name":"玄幻魔法","sort":null,"create
+2026-07-28 00:34:57 | INFO     | [作品分类] 共 7 个分类
+2026-07-28 00:34:57 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listClickRank
+2026-07-28 00:34:57 | INFO     | 响应状态码: 200
+2026-07-28 00:34:57 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 00:34:57 | INFO     | [点击榜单] 共 10 本书
+2026-07-28 00:34:57 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:34:58 | INFO     | 响应状态码: 200
+2026-07-28 00:34:58 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"10","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 00:34:58 | INFO     | [搜索书籍成功] 找到 3 本书, 第一个书籍ID: 1085
+2026-07-28 00:34:58 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:34:58 | INFO     | 响应状态码: 200
+2026-07-28 00:34:58 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzQ4OTksInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE3MDA5OTMzMH0.B3mcjIN1dVEcBoWXdV40TL8wY_RQAxGftyn6Ja-Q6urQYqjuDgLw8oG4W1_wjml123b-v9B1bpsLkcWkZ_LuNQ"}}
+2026-07-28 00:34:58 | INFO     | [全局登录成功] token: eyJhbGciOiJIUzUxMiJ9...
+2026-07-28 00:34:58 | INFO     | 请求 GET, http://novel.hctestedu.com/user/listBookShelfByPage
+2026-07-28 00:34:58 | INFO     | 响应状态码: 200
+2026-07-28 00:34:58 | INFO     | 响应结果: {"code":"1001","msg":"未登录或登陆失效！","data":null}
+2026-07-28 00:35:02 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:35:02 | INFO     | 响应状态码: 200
+2026-07-28 00:35:02 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzQ5MDMsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE3MDEwMzcyNX0.KGaq6sf89d8MtwuaRkEBnfQtdEUpDPs2ToxE69cajHNx-BjUAkMXP419nQsWkRtNR63Cb7gdgzpiyjOeA4egbg"}}
+2026-07-28 00:35:02 | INFO     | [登录成功] token: eyJhbGciOiJIUzUxMiJ9...
+2026-07-28 00:35:02 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listRank
+2026-07-28 00:35:02 | INFO     | 响应状态码: 200
+2026-07-28 00:35:02 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 00:35:02 | INFO     | [综合排行榜] 共 10 本书
+2026-07-28 00:35:02 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listNewRank
+2026-07-28 00:35:02 | INFO     | 响应状态码: 200
+2026-07-28 00:35:02 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"1190","workDirection":null,"catId":"2","catName":"武侠仙侠","picUrl":"/images/default.gif","bookName":"虚幻之境：仙魔大战之扶胥帝君","authorId":"756","authorName":"lumman","bookDesc":"【朱砂痣】三部系列：系列一&nbsp;“月”《云上夕轮》。【放荡不羁少主×神秘莫测孤女】她，家族蒙冤千年，受尽冷眼，依然保持本心。&nbsp;本以为世间冷暖再与她无关，直到遇见他。他，玩世不恭的少主，不受千条家规束缚，只想快意江湖。&nbsp;本以为不会儿女情长，奈何树下遇见她。她，六界医界圣手的唯一徒弟，悬壶济世，医行天下。&nbsp;本以为此生会嫁于温润男子，却做了百花争艳中最美的那一朵。他，六界最富有的风流仙君，举止轻浮，放荡不羁。&nbsp;本只想做个无人管束没有牵绊的闲散神仙，可奈何采中了一朵情花无法自拔。&nbsp;他，天生沾染魔气，无家可归，人人欺辱。本以为
+2026-07-28 00:35:02 | INFO     | [新书榜单] 共 10 本书
+2026-07-28 00:35:02 | INFO     | 请求 GET, http://novel.hctestedu.com/book/queryBookDetail/1085
+2026-07-28 00:35:02 | INFO     | 响应状态码: 200
+2026-07-28 00:35:02 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"id":"1085","workDirection":"0","catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":"1087","wordCount":"2509","commentCount":"4","yesterdayBuy":"0","lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"2023-04-05T06:04:51.000+0000","isVip":"0","status":"0","updateTime"
+2026-07-28 00:35:02 | INFO     | [查看书籍详情成功] 书名: 斗破苍穹番外
+2026-07-28 00:35:02 | INFO     | 请求 GET, http://novel.hctestedu.com/user/listReadHistoryByPage
+2026-07-28 00:35:03 | INFO     | 响应状态码: 200
+2026-07-28 00:35:03 | INFO     | 响应结果: {"code":"1001","msg":"未登录或登陆失效！","data":null}
+2026-07-28 00:35:03 | INFO     | 请求 GET, http://novel.hctestedu.com/user/userInfo
+2026-07-28 00:35:03 | INFO     | 响应状态码: 200
+2026-07-28 00:35:03 | INFO     | 响应结果: {"code":"1001","msg":"未登录或登陆失效！","data":null}
+2026-07-28 00:35:03 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listUpdateRank
+2026-07-28 00:35:03 | INFO     | 响应状态码: 200
+2026-07-28 00:35:03 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29958","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"阿萨的","authorId":"2750","authorName":"shen1123","bookDesc":"阿萨的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3","commentCount":null,"yesterdayBuy":null,"lastIndexId":"2078451421606416384","lastIndexName":"1","lastIndexUpdateTime":"07/18 20:06","isVip":null,"status":null,"updateTime":null,"createTime":null,"crawlSourceId":null,"crawlBook
+2026-07-28 00:35:03 | INFO     | [更新榜单] 共 23 本书
+2026-07-28 00:35:03 | INFO     | 测试会话结束
+2026-07-28 00:35:48 | INFO     | [全局HTTP客户端] 初始化
+2026-07-28 00:35:49 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listBookCategory
+2026-07-28 00:35:49 | INFO     | 响应状态码: 200
+2026-07-28 00:35:49 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"1","workDirection":"1","name":"其他类型","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"2","workDirection":"0","name":"历史军事","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"3","workDirection":"0","name":"武侠修真","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"4","workDirection":"0","name":"玄幻魔法","sort":null,"create
+2026-07-28 00:35:49 | INFO     | [作品分类] 共 7 个分类
+2026-07-28 00:35:49 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listClickRank
+2026-07-28 00:35:49 | INFO     | 响应状态码: 200
+2026-07-28 00:35:49 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 00:35:49 | INFO     | [点击榜单] 共 10 本书
+2026-07-28 00:35:49 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:35:50 | INFO     | 响应状态码: 200
+2026-07-28 00:35:50 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"10","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 00:35:50 | INFO     | [搜索书籍成功] 找到 3 本书, 第一个书籍ID: 1085
+2026-07-28 00:35:50 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listRank
+2026-07-28 00:35:50 | INFO     | 响应状态码: 200
+2026-07-28 00:35:50 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 00:35:50 | INFO     | [综合排行榜] 共 10 本书
+2026-07-28 00:35:50 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listNewRank
+2026-07-28 00:35:50 | INFO     | 响应状态码: 200
+2026-07-28 00:35:50 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"1190","workDirection":null,"catId":"2","catName":"武侠仙侠","picUrl":"/images/default.gif","bookName":"虚幻之境：仙魔大战之扶胥帝君","authorId":"756","authorName":"lumman","bookDesc":"【朱砂痣】三部系列：系列一&nbsp;“月”《云上夕轮》。【放荡不羁少主×神秘莫测孤女】她，家族蒙冤千年，受尽冷眼，依然保持本心。&nbsp;本以为世间冷暖再与她无关，直到遇见他。他，玩世不恭的少主，不受千条家规束缚，只想快意江湖。&nbsp;本以为不会儿女情长，奈何树下遇见她。她，六界医界圣手的唯一徒弟，悬壶济世，医行天下。&nbsp;本以为此生会嫁于温润男子，却做了百花争艳中最美的那一朵。他，六界最富有的风流仙君，举止轻浮，放荡不羁。&nbsp;本只想做个无人管束没有牵绊的闲散神仙，可奈何采中了一朵情花无法自拔。&nbsp;他，天生沾染魔气，无家可归，人人欺辱。本以为
+2026-07-28 00:35:50 | INFO     | [新书榜单] 共 10 本书
+2026-07-28 00:35:50 | INFO     | 请求 GET, http://novel.hctestedu.com/book/queryBookDetail/1085
+2026-07-28 00:35:50 | INFO     | 响应状态码: 200
+2026-07-28 00:35:50 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"id":"1085","workDirection":"0","catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":"1087","wordCount":"2509","commentCount":"4","yesterdayBuy":"0","lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"2023-04-05T06:04:51.000+0000","isVip":"0","status":"0","updateTime"
+2026-07-28 00:35:50 | INFO     | [查看书籍详情成功] 书名: 斗破苍穹番外
+2026-07-28 00:35:50 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listUpdateRank
+2026-07-28 00:35:50 | INFO     | 响应状态码: 200
+2026-07-28 00:35:50 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29958","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"阿萨的","authorId":"2750","authorName":"shen1123","bookDesc":"阿萨的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3","commentCount":null,"yesterdayBuy":null,"lastIndexId":"2078451421606416384","lastIndexName":"1","lastIndexUpdateTime":"07/18 20:06","isVip":null,"status":null,"updateTime":null,"createTime":null,"crawlSourceId":null,"crawlBook
+2026-07-28 00:35:50 | INFO     | [更新榜单] 共 23 本书
+2026-07-28 00:35:50 | INFO     | 测试会话结束
+2026-07-28 00:38:05 | INFO     | [全局HTTP客户端] 初始化
+2026-07-28 00:38:05 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listBookCategory
+2026-07-28 00:38:05 | INFO     | 响应状态码: 200
+2026-07-28 00:38:05 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"1","workDirection":"1","name":"其他类型","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"2","workDirection":"0","name":"历史军事","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"3","workDirection":"0","name":"武侠修真","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"4","workDirection":"0","name":"玄幻魔法","sort":null,"create
+2026-07-28 00:38:05 | INFO     | [作品分类] 共 7 个分类
+2026-07-28 00:38:05 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listClickRank
+2026-07-28 00:38:06 | INFO     | 响应状态码: 200
+2026-07-28 00:38:06 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 00:38:06 | INFO     | [点击榜单] 共 10 本书
+2026-07-28 00:38:06 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:38:06 | INFO     | 响应状态码: 200
+2026-07-28 00:38:06 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"10","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 00:38:06 | INFO     | [搜索书籍成功] 找到 3 本书, 第一个书籍ID: 1085
+2026-07-28 00:38:06 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listRank
+2026-07-28 00:38:06 | INFO     | 响应状态码: 200
+2026-07-28 00:38:06 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 00:38:06 | INFO     | [综合排行榜] 共 10 本书
+2026-07-28 00:38:06 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listNewRank
+2026-07-28 00:38:06 | INFO     | 响应状态码: 200
+2026-07-28 00:38:06 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"1190","workDirection":null,"catId":"2","catName":"武侠仙侠","picUrl":"/images/default.gif","bookName":"虚幻之境：仙魔大战之扶胥帝君","authorId":"756","authorName":"lumman","bookDesc":"【朱砂痣】三部系列：系列一&nbsp;“月”《云上夕轮》。【放荡不羁少主×神秘莫测孤女】她，家族蒙冤千年，受尽冷眼，依然保持本心。&nbsp;本以为世间冷暖再与她无关，直到遇见他。他，玩世不恭的少主，不受千条家规束缚，只想快意江湖。&nbsp;本以为不会儿女情长，奈何树下遇见她。她，六界医界圣手的唯一徒弟，悬壶济世，医行天下。&nbsp;本以为此生会嫁于温润男子，却做了百花争艳中最美的那一朵。他，六界最富有的风流仙君，举止轻浮，放荡不羁。&nbsp;本只想做个无人管束没有牵绊的闲散神仙，可奈何采中了一朵情花无法自拔。&nbsp;他，天生沾染魔气，无家可归，人人欺辱。本以为
+2026-07-28 00:38:06 | INFO     | [新书榜单] 共 10 本书
+2026-07-28 00:38:06 | INFO     | 请求 GET, http://novel.hctestedu.com/book/queryBookDetail/1085
+2026-07-28 00:38:07 | INFO     | 响应状态码: 200
+2026-07-28 00:38:07 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"id":"1085","workDirection":"0","catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":"1087","wordCount":"2509","commentCount":"4","yesterdayBuy":"0","lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"2023-04-05T06:04:51.000+0000","isVip":"0","status":"0","updateTime"
+2026-07-28 00:38:07 | INFO     | [查看书籍详情成功] 书名: 斗破苍穹番外
+2026-07-28 00:38:07 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listUpdateRank
+2026-07-28 00:38:07 | INFO     | 响应状态码: 200
+2026-07-28 00:38:07 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29958","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"阿萨的","authorId":"2750","authorName":"shen1123","bookDesc":"阿萨的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3","commentCount":null,"yesterdayBuy":null,"lastIndexId":"2078451421606416384","lastIndexName":"1","lastIndexUpdateTime":"07/18 20:06","isVip":null,"status":null,"updateTime":null,"createTime":null,"crawlSourceId":null,"crawlBook
+2026-07-28 00:38:07 | INFO     | [更新榜单] 共 23 本书
+2026-07-28 00:38:07 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:38:07 | INFO     | 响应状态码: 200
+2026-07-28 00:38:07 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU3NzUwODgsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTE3MDI4ODU2OH0.muuwxUS3ZtjrmmFrzA_6fDynjI2nSK_asj4aphCMm4cURFngFZvZa5Q7Hv_b5MTIVReRk7ab27eDrJmw_gxdhA"}}
+2026-07-28 00:38:07 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 00:38:07 | INFO     | 响应状态码: 200
+2026-07-28 00:38:07 | INFO     | 响应结果: {"code":"1004","msg":"手机号或密码错误！","data":null}
+2026-07-28 00:38:07 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:38:07 | INFO     | 响应状态码: 200
+2026-07-28 00:38:07 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 00:38:07 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 00:38:07 | INFO     | 响应状态码: 200
+2026-07-28 00:38:07 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"1128","list":[{"id":"118","workDirection":null,"catId":"5","catName":"科幻灵异","picUrl":"/localPic/2021/08/08/2d7c0038fa6443988799295d35ab5b24.jpg","bookName":"我的123反派生涯","authorId":"1","authorName":"作者：桃符","bookDesc":"高考前夕，班里的吊车尾张浩宇突然被神奇的反派系统附体，至此他逆天改命，开启他传奇的反派生涯。 鹿鼎记的世界，我是郑克爽，笑傲江湖的世界，我是田伯光。射雕英雄传的世界，我是欧阳克，神雕侠侣的世界我是尹志平。 无数的世界我都充当着反派的角色，我的口号是：欺负主角是我的义务，调戏女主是我的责任！ 最新章节推荐地址：https://m.shuquge.com/s/144685.html","score":"4.9","
+2026-07-28 00:38:07 | INFO     | 测试会话结束
+2026-07-28 14:32:23 | INFO     | [全局HTTP客户端] 初始化
+2026-07-28 14:32:23 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listBookCategory
+2026-07-28 14:32:24 | INFO     | 响应状态码: 200
+2026-07-28 14:32:24 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"1","workDirection":"1","name":"其他类型","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"2","workDirection":"0","name":"历史军事","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"3","workDirection":"0","name":"武侠修真","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"4","workDirection":"0","name":"玄幻魔法","sort":null,"create
+2026-07-28 14:32:24 | INFO     | [作品分类] 共 7 个分类
+2026-07-28 14:32:24 | INFO     | [登录] 请求参数: {'username': '15574113906', 'password': '123456'}
+2026-07-28 14:32:24 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 14:32:24 | INFO     | 响应状态码: 200
+2026-07-28 14:32:24 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU4MjUxNDYsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTIyMDM0NjMxM30.01ZJ9p50uXwInh8xy2-aT9JF52pVqdBENrzd8N4bjBqydOQcjclIsMprT7SgwCUxGWo8afcSQgGi-2DKB16V3Q"}}
+2026-07-28 14:32:24 | INFO     | [登录成功] token: eyJhbGciOiJIUzUxMiJ9...
+2026-07-28 14:32:24 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listClickRank
+2026-07-28 14:32:24 | INFO     | 响应状态码: 200
+2026-07-28 14:32:24 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 14:32:24 | INFO     | [点击榜单] 共 10 本书
+2026-07-28 14:32:24 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 14:32:24 | INFO     | 响应状态码: 200
+2026-07-28 14:32:24 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"10","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 14:32:24 | INFO     | [搜索书籍成功] 找到 3 本书, 第一个书籍ID: 1085
+2026-07-28 14:32:24 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listRank
+2026-07-28 14:32:24 | INFO     | 响应状态码: 200
+2026-07-28 14:32:24 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 14:32:24 | INFO     | [综合排行榜] 共 10 本书
+2026-07-28 14:32:24 | INFO     | [搜索书籍] 请求参数: {'curr': 1, 'limit': 10, 'keyword': '斗破苍穹'}
+2026-07-28 14:32:24 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 14:32:24 | INFO     | 响应状态码: 200
+2026-07-28 14:32:24 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"10","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 14:32:24 | INFO     | [搜索成功] 找到 3 本书, 选中书籍ID: 1085
+2026-07-28 14:32:24 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listNewRank
+2026-07-28 14:32:24 | INFO     | 响应状态码: 200
+2026-07-28 14:32:24 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"2920","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/localPic/2024/07/21/865d9936809049bfa2b80b990779014d.png","bookName":"华测","authorId":"1648","authorName":"柚一","bookDesc":"小说介绍","score":null,"bookStatus":null,"visitCount":null,"wordCount":"267","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1950843649810096128","lastIndexName":"章节名1753952343.883513","lastIndexUpdateTime":"2025-07-31T08:59:06.000+0000","isVip":null,"status":nul
+2026-07-28 14:32:24 | INFO     | [新书榜单] 共 10 本书
+2026-07-28 14:32:24 | INFO     | 请求 GET, http://novel.hctestedu.com/book/queryBookDetail/1085
+2026-07-28 14:32:24 | INFO     | 响应状态码: 200
+2026-07-28 14:32:24 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"id":"1085","workDirection":"0","catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":"1088","wordCount":"2509","commentCount":"4","yesterdayBuy":"0","lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"2023-04-05T06:04:51.000+0000","isVip":"0","status":"0","updateTime"
+2026-07-28 14:32:24 | INFO     | [查看书籍详情成功] 书名: 斗破苍穹番外
+2026-07-28 14:32:24 | INFO     | 请求 GET, http://novel.hctestedu.com/book/queryBookDetail/1085
+2026-07-28 14:32:24 | INFO     | 响应状态码: 200
+2026-07-28 14:32:24 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"id":"1085","workDirection":"0","catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":"1088","wordCount":"2509","commentCount":"4","yesterdayBuy":"0","lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"2023-04-05T06:04:51.000+0000","isVip":"0","status":"0","updateTime"
+2026-07-28 14:32:24 | INFO     | [查看详情成功] 书名: 斗破苍穹番外
+2026-07-28 14:32:24 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listUpdateRank
+2026-07-28 14:32:25 | INFO     | 响应状态码: 200
+2026-07-28 14:32:25 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29958","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"阿萨的","authorId":"2750","authorName":"shen1123","bookDesc":"阿萨的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3","commentCount":null,"yesterdayBuy":null,"lastIndexId":"2078451421606416384","lastIndexName":"1","lastIndexUpdateTime":"07/18 20:06","isVip":null,"status":null,"updateTime":null,"createTime":null,"crawlSourceId":null,"crawlBook
+2026-07-28 14:32:25 | INFO     | [更新榜单] 共 23 本书
+2026-07-28 14:32:25 | INFO     | [评论书籍] 请求参数: {'bookId': '1085', 'content': '这本书非常好看，强烈推荐！'}
+2026-07-28 14:32:25 | INFO     | 请求 POST, http://novel.hctestedu.com/comment/add
+2026-07-28 14:32:25 | INFO     | 响应状态码: 404
+2026-07-28 14:32:25 | INFO     | 响应结果: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page Not Found</title>
+    <script>
+        setTimeout(function () {
+            location.href = '/';
+        },1000)
+
+    </script>
+</head>
+<body style="background: url(/images/404.jpeg) no-repeat;" >
+
+
+</body>
+</html>
+2026-07-28 14:32:25 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 14:32:26 | INFO     | 响应状态码: 200
+2026-07-28 14:32:26 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU4MjUxNDgsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTIyMDM0ODEyMH0.qFnK3OKnRCshyFzFrd5P2OcL4pdcvnpwaDF8ugW0sOd3epxuuhpOsnwcBSLq7hekX22ixiCC2u_tv6zVLDlAgQ"}}
+2026-07-28 14:32:26 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 14:32:26 | INFO     | 响应状态码: 200
+2026-07-28 14:32:26 | INFO     | 响应结果: {"code":"1004","msg":"手机号或密码错误！","data":null}
+2026-07-28 14:32:26 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 14:32:26 | INFO     | 响应状态码: 200
+2026-07-28 14:32:26 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 14:32:26 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 14:32:26 | INFO     | 响应状态码: 200
+2026-07-28 14:32:26 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"1128","list":[{"id":"118","workDirection":null,"catId":"5","catName":"科幻灵异","picUrl":"/localPic/2021/08/08/2d7c0038fa6443988799295d35ab5b24.jpg","bookName":"我的123反派生涯","authorId":"1","authorName":"作者：桃符","bookDesc":"高考前夕，班里的吊车尾张浩宇突然被神奇的反派系统附体，至此他逆天改命，开启他传奇的反派生涯。 鹿鼎记的世界，我是郑克爽，笑傲江湖的世界，我是田伯光。射雕英雄传的世界，我是欧阳克，神雕侠侣的世界我是尹志平。 无数的世界我都充当着反派的角色，我的口号是：欺负主角是我的义务，调戏女主是我的责任！ 最新章节推荐地址：https://m.shuquge.com/s/144685.html","score":"4.9","
+2026-07-28 14:32:26 | INFO     | 测试会话结束
+2026-07-28 14:45:46 | INFO     | [全局HTTP客户端] 初始化
+2026-07-28 14:45:46 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listBookCategory
+2026-07-28 14:45:46 | INFO     | 响应状态码: 200
+2026-07-28 14:45:46 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"1","workDirection":"1","name":"其他类型","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"2","workDirection":"0","name":"历史军事","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"3","workDirection":"0","name":"武侠修真","sort":null,"createUserId":null,"createTime":null,"updateUserId":null,"updateTime":null},{"id":"4","workDirection":"0","name":"玄幻魔法","sort":null,"create
+2026-07-28 14:45:46 | INFO     | [作品分类] 共 7 个分类
+2026-07-28 14:45:46 | INFO     | [登录] 请求参数: {'username': '15574113906', 'password': '123456'}
+2026-07-28 14:45:46 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 14:45:46 | INFO     | 响应状态码: 200
+2026-07-28 14:45:46 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU4MjU5NDgsInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTIyMTE0ODUwNH0.8-d04_b2MWvwAnoQn7Kh8QW1uJXddHqxgbjS5IGwbpiZnfvZ1dGhGShTB-__iBqqdyGZbTCUY72jMGo4X3I-tg"}}
+2026-07-28 14:45:46 | INFO     | [登录成功] token: eyJhbGciOiJIUzUxMiJ9...
+2026-07-28 14:45:46 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listClickRank
+2026-07-28 14:45:46 | INFO     | 响应状态码: 200
+2026-07-28 14:45:46 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 14:45:46 | INFO     | [点击榜单] 共 10 本书
+2026-07-28 14:45:46 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 14:45:46 | INFO     | 响应状态码: 200
+2026-07-28 14:45:46 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"10","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 14:45:46 | INFO     | [搜索书籍成功] 找到 3 本书, 第一个书籍ID: 1085
+2026-07-28 14:45:46 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listRank
+2026-07-28 14:45:46 | INFO     | 响应状态码: 200
+2026-07-28 14:45:46 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29515","workDirection":null,"catId":"2","catName":"武侠奇幻","picUrl":"/files/2025/12/30/a86cdf20-0bdc-45fc-ad69-51a45630d830.png","bookName":"乱写的","authorId":"13388889999","authorName":"13388889999","bookDesc":"测试用的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3000","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1","lastIndexName":"7","lastIndexUpdateTime":"2025-12-31T16:00:00.000+0000","isVip":null,"status":null,"updateTime":nu
+2026-07-28 14:45:46 | INFO     | [综合排行榜] 共 10 本书
+2026-07-28 14:45:46 | INFO     | [搜索书籍] 请求参数: {'curr': 1, 'limit': 10, 'keyword': '斗破苍穹'}
+2026-07-28 14:45:46 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 14:45:46 | INFO     | 响应状态码: 200
+2026-07-28 14:45:46 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"10","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 14:45:46 | INFO     | [搜索成功] 找到 3 本书, 选中书籍ID: 1085
+2026-07-28 14:45:46 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listNewRank
+2026-07-28 14:45:46 | INFO     | 响应状态码: 200
+2026-07-28 14:45:46 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"2920","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/localPic/2024/07/21/865d9936809049bfa2b80b990779014d.png","bookName":"华测","authorId":"1648","authorName":"柚一","bookDesc":"小说介绍","score":null,"bookStatus":null,"visitCount":null,"wordCount":"267","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1950843649810096128","lastIndexName":"章节名1753952343.883513","lastIndexUpdateTime":"2025-07-31T08:59:06.000+0000","isVip":null,"status":nul
+2026-07-28 14:45:46 | INFO     | [新书榜单] 共 10 本书
+2026-07-28 14:45:46 | INFO     | 请求 GET, http://novel.hctestedu.com/book/queryBookDetail/1085
+2026-07-28 14:45:46 | INFO     | 响应状态码: 200
+2026-07-28 14:45:46 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"id":"1085","workDirection":"0","catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":"1088","wordCount":"2509","commentCount":"4","yesterdayBuy":"0","lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"2023-04-05T06:04:51.000+0000","isVip":"0","status":"0","updateTime"
+2026-07-28 14:45:46 | INFO     | [查看书籍详情成功] 书名: 斗破苍穹番外
+2026-07-28 14:45:46 | INFO     | 请求 GET, http://novel.hctestedu.com/book/queryBookDetail/1085
+2026-07-28 14:45:47 | INFO     | 响应状态码: 200
+2026-07-28 14:45:47 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"id":"1085","workDirection":"0","catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":"1088","wordCount":"2509","commentCount":"4","yesterdayBuy":"0","lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"2023-04-05T06:04:51.000+0000","isVip":"0","status":"0","updateTime"
+2026-07-28 14:45:47 | INFO     | [查看详情成功] 书名: 斗破苍穹番外
+2026-07-28 14:45:47 | INFO     | 请求 GET, http://novel.hctestedu.com/book/listUpdateRank
+2026-07-28 14:45:47 | INFO     | 响应状态码: 200
+2026-07-28 14:45:47 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":[{"id":"29958","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"阿萨的","authorId":"2750","authorName":"shen1123","bookDesc":"阿萨的","score":null,"bookStatus":null,"visitCount":null,"wordCount":"3","commentCount":null,"yesterdayBuy":null,"lastIndexId":"2078451421606416384","lastIndexName":"1","lastIndexUpdateTime":"07/18 20:06","isVip":null,"status":null,"updateTime":null,"createTime":null,"crawlSourceId":null,"crawlBook
+2026-07-28 14:45:47 | INFO     | [更新榜单] 共 23 本书
+2026-07-28 14:45:47 | INFO     | [评论书籍] 请求参数: {'bookId': '1085', 'commentContent': '这本书非常好看，强烈推荐！'}
+2026-07-28 14:45:47 | INFO     | 请求 POST, http://novel.hctestedu.com/book/addBookComment
+2026-07-28 14:45:47 | INFO     | 响应状态码: 200
+2026-07-28 14:45:47 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":null}
+2026-07-28 14:45:47 | INFO     | [评论成功] 书籍ID: 1085
+2026-07-28 14:45:47 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 14:45:47 | INFO     | 响应状态码: 200
+2026-07-28 14:45:47 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"token":"eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3ODU4MjU5NDksInN1YiI6IntcImlkXCI6MTc5MTgzNjUxOTEzNTAwMjYyNCxcInVzZXJuYW1lXCI6XCIxNTU3NDExMzkwNlwiLFwibmlja05hbWVcIjpcIjE1NTc0MTEzOTA2XCJ9IiwiY3JlYXRlZCI6MTc4NTIyMTE0OTM3MX0.9p6bmgzm-7eM74r2zPAiX25VwhxsUrot_R063B6m_JhdGaUh8ZAsPRP8QKa_caWt9ECWmFhhfrBXJaRT7bGrEg"}}
+2026-07-28 14:45:47 | INFO     | 请求 POST, http://novel.hctestedu.com/user/login
+2026-07-28 14:45:47 | INFO     | 响应状态码: 200
+2026-07-28 14:45:47 | INFO     | 响应结果: {"code":"1004","msg":"手机号或密码错误！","data":null}
+2026-07-28 14:45:47 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 14:45:47 | INFO     | 响应状态码: 200
+2026-07-28 14:45:47 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"3","list":[{"id":"1085","workDirection":null,"catId":"1","catName":"玄幻奇幻","picUrl":"/images/default.gif","bookName":"斗破苍穹番外","authorId":"649","authorName":"好先生","bookDesc":"12311111111111111111111阿发发发烦烦烦烦烦烦烦烦烦烦烦烦烦烦烦","score":"6.5","bookStatus":"0","visitCount":null,"wordCount":"2509","commentCount":null,"yesterdayBuy":null,"lastIndexId":"1643494888959746048","lastIndexName":"新章节01","lastIndexUpdateTime":"04/05 14:04","i
+2026-07-28 14:45:47 | INFO     | 请求 GET, http://novel.hctestedu.com/book/searchByPage
+2026-07-28 14:45:47 | INFO     | 响应状态码: 200
+2026-07-28 14:45:47 | INFO     | 响应结果: {"code":"200","msg":"SUCCESS","data":{"pageNum":"1","pageSize":"20","total":"1128","list":[{"id":"118","workDirection":null,"catId":"5","catName":"科幻灵异","picUrl":"/localPic/2021/08/08/2d7c0038fa6443988799295d35ab5b24.jpg","bookName":"我的123反派生涯","authorId":"1","authorName":"作者：桃符","bookDesc":"高考前夕，班里的吊车尾张浩宇突然被神奇的反派系统附体，至此他逆天改命，开启他传奇的反派生涯。 鹿鼎记的世界，我是郑克爽，笑傲江湖的世界，我是田伯光。射雕英雄传的世界，我是欧阳克，神雕侠侣的世界我是尹志平。 无数的世界我都充当着反派的角色，我的口号是：欺负主角是我的义务，调戏女主是我的责任！ 最新章节推荐地址：https://m.shuquge.com/s/144685.html","score":"4.9","
+2026-07-28 14:45:47 | INFO     | 测试会话结束
