@@ -57,29 +57,56 @@ def resolve_build_url():
 
 
 def build_payload(stats, build_url, job_name, build_number, exit_code):
-    """构造富文本消息，让「Allure 报告」以可点击文字展示而非裸露链接"""
+    """构造飞书消息卡片：彩色标题栏 + markdown 正文，报告入口为可点击文字"""
     total = sum(stats.values())
     rate = stats["passed"] / total * 100 if total else 0.0
     verdict = "成功" if exit_code == 0 else "失败"
     title = f"【{job_name} #{build_number}】构建{verdict}"
-    lines = [
-        [{"tag": "text", "text": f"通过率：{rate:.1f}%（{stats['passed']}/{total}）"}],
-        [{"tag": "text",
-          "text": f"失败：{stats['failed']}　异常：{stats['broken']}　跳过：{stats['skipped']}"}],
-        [
-            {"tag": "a", "text": "构建页", "href": build_url},
-            {"tag": "text", "text": "　"},
-            {"tag": "a", "text": "Allure 报告", "href": build_url + "allure"},
+    card = {
+        "config": {"wide_screen_mode": True},
+        "header": {
+            "template": "green" if exit_code == 0 else "red",
+            "title": {"tag": "plain_text", "content": title},
+        },
+        "elements": [
+            {
+                "tag": "div",
+                "text": {
+                    "tag": "lark_md",
+                    "content": f"**通过率：**{rate:.1f}%（{stats['passed']}/{total}）",
+                },
+            },
+            {
+                "tag": "div",
+                "text": {
+                    "tag": "lark_md",
+                    "content": (
+                        f"**失败：**{stats['failed']}　"
+                        f"**异常：**{stats['broken']}　"
+                        f"**跳过：**{stats['skipped']}"
+                    ),
+                },
+            },
+            {"tag": "hr"},
+            {
+                "tag": "div",
+                "text": {
+                    "tag": "lark_md",
+                    "content": (
+                        f"[构建页]({build_url}) ｜ "
+                        f"[Allure 报告]({build_url}allure)"
+                    ),
+                },
+            },
         ],
-    ]
-    payload = {
-        "msg_type": "post",
-        "content": {"post": {"zh_cn": {"title": title, "content": lines}}},
     }
-    log_text = "\n".join(
-        [title] + [line[0]["text"] for line in lines[:2]] + ["构建页 / Allure 报告：可点击链接"]
+    log_text = (
+        f"{title}\n"
+        f"通过率：{rate:.1f}%（{stats['passed']}/{total}）\n"
+        f"失败：{stats['failed']}　异常：{stats['broken']}　跳过：{stats['skipped']}\n"
+        f"构建页 / Allure 报告：卡片内可点击"
     )
-    return payload, log_text
+    return {"msg_type": "interactive", "card": card}, log_text
 
 
 def send(webhook, payload):
