@@ -1,10 +1,8 @@
 # -*- coding: utf-8 -*-
 """构建结束后汇总 allure-results 并推送到 Lark/飞书群自定义机器人。
 
-依赖环境变量：
-- FEISHU_WEBHOOK：群机器人 webhook 地址（由 Jenkins 凭据注入）
-- PYTEST_EXIT_CODE：pytest 退出码，决定构建结论
-- BUILD_URL / JOB_NAME / BUILD_NUMBER：Jenkins 内置变量
+webhook 来源优先级：环境变量 FEISHU_WEBHOOK > Jenkins 目录下的受限文件。
+本地直接运行时可通过 PYTEST_EXIT_CODE 指定构建结论。
 """
 import glob
 import json
@@ -13,6 +11,17 @@ import sys
 import urllib.request
 
 STATUS_KEYS = ("passed", "failed", "broken", "skipped")
+WEBHOOK_FILE = "/Users/a/.jenkins/feishu_webhook"
+
+
+def resolve_webhook():
+    webhook = os.getenv("FEISHU_WEBHOOK", "").strip()
+    if webhook:
+        return webhook
+    if os.path.isfile(WEBHOOK_FILE):
+        with open(WEBHOOK_FILE, encoding="utf-8") as f:
+            return f.read().strip()
+    return ""
 
 
 def collect(result_dir="allure-results"):
@@ -51,15 +60,15 @@ def send(webhook, text):
         return response.read().decode()
 
 
-def main():
-    webhook = os.getenv("FEISHU_WEBHOOK", "").strip()
+def notify(exit_code=0, result_dir="allure-results"):
+    """推送构建结果，返回是否已发出"""
+    webhook = resolve_webhook()
     if not webhook:
-        print("[Lark] 未配置 FEISHU_WEBHOOK，跳过推送")
-        return 0
+        print("[Lark] 未找到 webhook，跳过推送")
+        return False
 
-    exit_code = int(os.getenv("PYTEST_EXIT_CODE", "0") or 0)
     text = build_text(
-        collect(),
+        collect(result_dir),
         os.getenv("BUILD_URL", ""),
         os.getenv("JOB_NAME", "api_test"),
         os.getenv("BUILD_NUMBER", ""),
@@ -67,6 +76,11 @@ def main():
     )
     print("[Lark] 推送内容:\n" + text)
     print("[Lark] 响应:", send(webhook, text))
+    return True
+
+
+def main():
+    notify(int(os.getenv("PYTEST_EXIT_CODE", "0") or 0))
     return 0
 
 

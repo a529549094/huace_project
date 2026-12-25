@@ -3,15 +3,27 @@ import base64
 import hashlib
 import hmac
 import json
+import os
 import time
 import uuid
 
 import pytest
 
 from config.settings import BASE_URL, DB_CONFIG, TEST_ACCOUNT, TOKEN_SECRET
+from notify_feishu import notify
 from utils.db_client import DBClient
 from utils.http_client import HttpClient
 from utils.logger import logger
+
+
+def pytest_terminal_summary(terminalreporter, exitstatus, config):
+    """Jenkins 构建结束后推送结果到 Lark 群；本地运行不推送"""
+    if not os.getenv("BUILD_NUMBER"):
+        return
+    try:
+        notify(int(exitstatus))
+    except Exception as exc:
+        logger.warning(f"[Lark] 推送失败: {exc}")
 
 
 @pytest.fixture(scope="session")
